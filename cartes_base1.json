@@ -1,0 +1,620 @@
+{
+  "communes": [
+    {
+      "name": "Abra",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/43",
+      "id": "base1-43"
+    },
+    {
+      "name": "Bulbizarre",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/44",
+      "id": "base1-44"
+    },
+    {
+      "name": "Chenipan",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/45",
+      "id": "base1-45"
+    },
+    {
+      "name": "Salamèche",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/46",
+      "id": "base1-46"
+    },
+    {
+      "name": "Taupiqueur",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/47",
+      "id": "base1-47"
+    },
+    {
+      "name": "Doduo",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/48",
+      "id": "base1-48"
+    },
+    {
+      "name": "Soporifik",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/49",
+      "id": "base1-49"
+    },
+    {
+      "name": "Fantominus",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/50",
+      "id": "base1-50"
+    },
+    {
+      "name": "Smogo",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/51",
+      "id": "base1-51"
+    },
+    {
+      "name": "Machoc",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/52",
+      "id": "base1-52"
+    },
+    {
+      "name": "Magnéti",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/53",
+      "id": "base1-53"
+    },
+    {
+      "name": "Chrysacier",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/54",
+      "id": "base1-54"
+    },
+    {
+      "name": "Nidoran ♂",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/55",
+      "id": "base1-55"
+    },
+    {
+      "name": "Onix",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/56",
+      "id": "base1-56"
+    },
+    {
+      "name": "Roucool",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/57",
+      "id": "base1-57"
+    },
+    {
+      "name": "Pikachu",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/58",
+      "id": "base1-58"
+    },
+    {
+      "name": "Ptitard",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/59",
+      "id": "base1-59"
+    },
+    {
+      "name": "Ponyta",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/60",
+      "id": "base1-60"
+    },
+    {
+      "name": "Rattata",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/61",
+      "id": "base1-61"
+    },
+    {
+      "name": "Sabelette",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/62",
+      "id": "base1-62"
+    },
+    {
+      "name": "Carapuce",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/63",
+      "id": "base1-63"
+    },
+    {
+      "name": "Staross",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/64",
+      "id": "base1-64"
+    },
+    {
+      "name": "Stari",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/65",
+      "id": "base1-65"
+    },
+    {
+      "name": "Saquedeneu",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/66",
+      "id": "base1-66"
+    },
+    {
+      "name": "Voltorbe",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/67",
+      "id": "base1-67"
+    },
+    {
+      "name": "Goupix",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/68",
+      "id": "base1-68"
+    },
+    {
+      "name": "Aspicot",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/69",
+      "id": "base1-69"
+    },
+    {
+      "name": "Léo",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/91",
+      "id": "base1-91"
+    },
+    {
+      "name": "Suppression d'Énergie",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/92",
+      "id": "base1-92"
+    },
+    {
+      "name": "Rafale de vent",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/93",
+      "id": "base1-93"
+    },
+    {
+      "name": "Potion",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/94",
+      "id": "base1-94"
+    },
+    {
+      "name": "Transfert",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/95",
+      "id": "base1-95"
+    },
+    {
+      "name": "Énergie Combat",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/97",
+      "id": "base1-97"
+    },
+    {
+      "name": "Énergie Feu",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/98",
+      "id": "base1-98"
+    },
+    {
+      "name": "Énergie Plante",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/99",
+      "id": "base1-99"
+    },
+    {
+      "name": "Énergie Électrique",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/100",
+      "id": "base1-100"
+    },
+    {
+      "name": "Énergie Psy",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/101",
+      "id": "base1-101"
+    },
+    {
+      "name": "Énergie Eau",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/102",
+      "id": "base1-102"
+    }
+  ],
+  "peu_communes": [
+    {
+      "name": "Arcanin",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/23",
+      "id": "base1-23"
+    },
+    {
+      "name": "Reptincel",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/24",
+      "id": "base1-24"
+    },
+    {
+      "name": "Lamantine",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/25",
+      "id": "base1-25"
+    },
+    {
+      "name": "Minidraco",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/26",
+      "id": "base1-26"
+    },
+    {
+      "name": "Canarticho",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/27",
+      "id": "base1-27"
+    },
+    {
+      "name": "Caninos",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/28",
+      "id": "base1-28"
+    },
+    {
+      "name": "Spectrum",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/29",
+      "id": "base1-29"
+    },
+    {
+      "name": "Herbizarre",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/30",
+      "id": "base1-30"
+    },
+    {
+      "name": "Lippoutou",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/31",
+      "id": "base1-31"
+    },
+    {
+      "name": "Kadabra",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/32",
+      "id": "base1-32"
+    },
+    {
+      "name": "Coconfort",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/33",
+      "id": "base1-33"
+    },
+    {
+      "name": "Machopeur",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/34",
+      "id": "base1-34"
+    },
+    {
+      "name": "Magicarpe",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/35",
+      "id": "base1-35"
+    },
+    {
+      "name": "Magmar",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/36",
+      "id": "base1-36"
+    },
+    {
+      "name": "Nidorino",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/37",
+      "id": "base1-37"
+    },
+    {
+      "name": "Têtarte",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/38",
+      "id": "base1-38"
+    },
+    {
+      "name": "Porygon",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/39",
+      "id": "base1-39"
+    },
+    {
+      "name": "Rattatac",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/40",
+      "id": "base1-40"
+    },
+    {
+      "name": "Otaria",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/41",
+      "id": "base1-41"
+    },
+    {
+      "name": "Carabaffe",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/42",
+      "id": "base1-42"
+    },
+    {
+      "name": "Défenseur",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/80",
+      "id": "base1-80"
+    },
+    {
+      "name": "Sauvegarde d'Énergie",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/81",
+      "id": "base1-81"
+    },
+    {
+      "name": "Guérison Totale",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/82",
+      "id": "base1-82"
+    },
+    {
+      "name": "Entretien",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/83",
+      "id": "base1-83"
+    },
+    {
+      "name": "PlusPower",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/84",
+      "id": "base1-84"
+    },
+    {
+      "name": "Centre Pokémon",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/85",
+      "id": "base1-85"
+    },
+    {
+      "name": "Flûte Pokémon",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/86",
+      "id": "base1-86"
+    },
+    {
+      "name": "Pokédex",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/87",
+      "id": "base1-87"
+    },
+    {
+      "name": "Professeur Chen",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/88",
+      "id": "base1-88"
+    },
+    {
+      "name": "Réanimation",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/89",
+      "id": "base1-89"
+    },
+    {
+      "name": "Super Potion",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/90",
+      "id": "base1-90"
+    },
+    {
+      "name": "Double Énergie Incolore",
+      "rarity": "Peu Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/96",
+      "id": "base1-96"
+    }
+  ],
+  "rares": [
+    {
+      "name": "Alakazam",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/1",
+      "id": "base1-1"
+    },
+    {
+      "name": "Tortank",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/2",
+      "id": "base1-2"
+    },
+    {
+      "name": "Leveinard",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/3",
+      "id": "base1-3"
+    },
+    {
+      "name": "Dracaufeu",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/4",
+      "id": "base1-4"
+    },
+    {
+      "name": "Mélofée",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/5",
+      "id": "base1-5"
+    },
+    {
+      "name": "Léviator",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/6",
+      "id": "base1-6"
+    },
+    {
+      "name": "Tygnon",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/7",
+      "id": "base1-7"
+    },
+    {
+      "name": "Mackogneur",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/8",
+      "id": "base1-8"
+    },
+    {
+      "name": "Magnéton",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/9",
+      "id": "base1-9"
+    },
+    {
+      "name": "Mewtwo",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/10",
+      "id": "base1-10"
+    },
+    {
+      "name": "Nidoking",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/11",
+      "id": "base1-11"
+    },
+    {
+      "name": "Feunard",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/12",
+      "id": "base1-12"
+    },
+    {
+      "name": "Tartard",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/13",
+      "id": "base1-13"
+    },
+    {
+      "name": "Raichu",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/14",
+      "id": "base1-14"
+    },
+    {
+      "name": "Florizarre",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/15",
+      "id": "base1-15"
+    },
+    {
+      "name": "Électhor",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/16",
+      "id": "base1-16"
+    },
+    {
+      "name": "Dardargnan",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/17",
+      "id": "base1-17"
+    },
+    {
+      "name": "Draco",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/18",
+      "id": "base1-18"
+    },
+    {
+      "name": "Triopikeur",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/19",
+      "id": "base1-19"
+    },
+    {
+      "name": "Élektek",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/20",
+      "id": "base1-20"
+    },
+    {
+      "name": "Électrode",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/21",
+      "id": "base1-21"
+    },
+    {
+      "name": "Roucoups",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/22",
+      "id": "base1-22"
+    },
+    {
+      "name": "Peluche Mélofée",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/70",
+      "id": "base1-70"
+    },
+    {
+      "name": "Recherche informatique",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/71",
+      "id": "base1-71"
+    },
+    {
+      "name": "Vaporisateur rétrograde",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/72",
+      "id": "base1-72"
+    },
+    {
+      "name": "Faux Professeur Chen",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/73",
+      "id": "base1-73"
+    },
+    {
+      "name": "Récupérateur",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/74",
+      "id": "base1-74"
+    },
+    {
+      "name": "Fillette",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/75",
+      "id": "base1-75"
+    },
+    {
+      "name": "Éleveur de Pokémon",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/76",
+      "id": "base1-76"
+    },
+    {
+      "name": "Marchand de Pokémon",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/77",
+      "id": "base1-77"
+    },
+    {
+      "name": "Rappel",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/78",
+      "id": "base1-78"
+    },
+    {
+      "name": "Double Suppression d'Énergie",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/fr/base/base1/79",
+      "id": "base1-79"
+    }
+  ]
+}
