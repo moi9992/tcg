@@ -191,42 +191,6 @@
       "rarity": "Commune",
       "image": "https://assets.tcgdex.net/fr/base/base1/95",
       "id": "base1-95"
-    },
-    {
-      "name": "Énergie Combat",
-      "rarity": "Commune",
-      "image": "https://assets.tcgdex.net/fr/base/base1/97",
-      "id": "base1-97"
-    },
-    {
-      "name": "Énergie Feu",
-      "rarity": "Commune",
-      "image": "https://assets.tcgdex.net/fr/base/base1/98",
-      "id": "base1-98"
-    },
-    {
-      "name": "Énergie Plante",
-      "rarity": "Commune",
-      "image": "https://assets.tcgdex.net/fr/base/base1/99",
-      "id": "base1-99"
-    },
-    {
-      "name": "Énergie Électrique",
-      "rarity": "Commune",
-      "image": "https://assets.tcgdex.net/fr/base/base1/100",
-      "id": "base1-100"
-    },
-    {
-      "name": "Énergie Psy",
-      "rarity": "Commune",
-      "image": "https://assets.tcgdex.net/fr/base/base1/101",
-      "id": "base1-101"
-    },
-    {
-      "name": "Énergie Eau",
-      "rarity": "Commune",
-      "image": "https://assets.tcgdex.net/fr/base/base1/102",
-      "id": "base1-102"
     }
   ],
   "peu_communes": [
@@ -615,6 +579,44 @@
       "rarity": "Rare",
       "image": "https://assets.tcgdex.net/fr/base/base1/79",
       "id": "base1-79"
+    }
+  ],
+  "energies": [
+    {
+      "name": "Énergie Combat",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/97",
+      "id": "base1-97"
+    },
+    {
+      "name": "Énergie Feu",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/98",
+      "id": "base1-98"
+    },
+    {
+      "name": "Énergie Plante",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/99",
+      "id": "base1-99"
+    },
+    {
+      "name": "Énergie Électrique",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/100",
+      "id": "base1-100"
+    },
+    {
+      "name": "Énergie Psy",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/101",
+      "id": "base1-101"
+    },
+    {
+      "name": "Énergie Eau",
+      "rarity": "Commune",
+      "image": "https://assets.tcgdex.net/fr/base/base1/102",
+      "id": "base1-102"
     }
   ]
 }
