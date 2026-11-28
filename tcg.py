@@ -1,8 +1,15 @@
 import json
+import os
 import random
 
 with open("cartes_base1.json", "r", encoding="utf-8") as f:
     base_cartes = json.load(f)
+
+if os.path.exists("collection.json"):
+    with open("collection.json", "r", encoding="utf-8") as f:
+        collection = json.load(f)
+else:
+    collection = {}
 
 
 def ouvrir_paquet():
@@ -18,4 +25,11 @@ def ouvrir_paquet():
 mon_paquet = ouvrir_paquet()
 
 for c in mon_paquet:
-    print(c["name"], c["rarity"], c["id"])
+    print(c["id"])
+    if c["id"] in collection:
+        collection[c["id"]] += 1
+    else:
+        collection[c["id"]] = 1
+
+with open("collection.json", "w", encoding="utf-8") as f:
+    json.dump(collection, f, ensure_ascii=False, indent=2)
