@@ -22,14 +22,12 @@ def ouvrir_paquet():
     return paquet
 
 
-mon_paquet = ouvrir_paquet()
-
-for c in mon_paquet:
-    print(c["id"])
-    if c["id"] in collection:
-        collection[c["id"]] += 1
-    else:
-        collection[c["id"]] = 1
-
-with open("collection.json", "w", encoding="utf-8") as f:
-    json.dump(collection, f, ensure_ascii=False, indent=2)
+def ajouter_a_collection(paquet):
+    for c in paquet:
+        print(c["id"])
+        if c["id"] in collection:
+            collection[c["id"]] += 1
+        else:
+            collection[c["id"]] = 1
+    with open("collection.json", "w", encoding="utf-8") as f:
+        json.dump(collection, f, ensure_ascii=False, indent=2)
