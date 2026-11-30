@@ -51,3 +51,30 @@ button {
         grid-template-columns: repeat(3, 1fr);
     }
 }
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin-bottom: 24px;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #fff;
+}
+
+.grille.paquet {
+    grid-template-columns: repeat(6, 1fr);
+    max-width: 1500px;
+}
+
+@media (max-width: 800px) {
+    .grille.paquet {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}

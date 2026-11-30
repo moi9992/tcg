@@ -8,6 +8,10 @@
 </head>
 <body>
     <h1>Mon TCG</h1>
+    <nav>
+    <a href="{{ url_for('page_tcg') }}">Collection</a>
+    <a href="{{ url_for('page_ouverture') }}">Ouverture</a>
+    </nav>
     <div class="grille">
     {% for carte in toutes_les_cartes %}
         {% if carte['id'] in collection %}

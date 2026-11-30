@@ -17,6 +17,7 @@ def page_tcg():
     )
 
 
+@app.route("/", methods=["GET", "POST"])
 @app.route("/ouverture", methods=["GET", "POST"])
 def page_ouverture():
     paquet = session.get("paquet", None)

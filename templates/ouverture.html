@@ -8,10 +8,14 @@
 </head>
 <body>
     <h1>Ouverture des paquets</h1>
+    <nav>
+    <a href="{{ url_for('page_tcg') }}">Collection</a>
+    <a href="{{ url_for('page_ouverture') }}">Ouverture</a>
+    </nav>
     <form action="" method="POST">
         <button name="action" value="ouvrir">Ouvrir un paquet</button>
     </form>
-    <div class="grille">
+    <div class="grille paquet">
     {% if paquet %}
         {% for carte in paquet %}
         <img src="{{carte['image']}}/high.webp" alt="{{carte['name']}}" class="carte">
