@@ -4,16 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ouverture de paquet</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
     <h1>Ouverture des paquets</h1>
     <form action="" method="POST">
         <button name="action" value="ouvrir">Ouvrir un paquet</button>
     </form>
+    <div class="grille">
     {% if paquet %}
         {% for carte in paquet %}
-        <img src="{{carte['image']}}/high.webp" alt="{{carte['name']}}">
+        <img src="{{carte['image']}}/high.webp" alt="{{carte['name']}}" class="carte">
         {% endfor %}
     {% endif %}
+    </div>
 </body>
 </html>

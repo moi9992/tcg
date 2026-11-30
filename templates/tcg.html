@@ -4,15 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mon TCG</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
     <h1>Mon TCG</h1>
+    <div class="grille">
     {% for carte in toutes_les_cartes %}
         {% if carte['id'] in collection %}
-        <img src="{{carte['image']}}/high.webp" alt="{{carte['name']}}">
+        <img src="{{carte['image']}}/high.webp" alt="{{carte['name']}}" class="carte">
         {% else %}
-        <h1>????</h1>
+        <div class="carte-manquante"></div>
         {% endif %}
     {% endfor %}
+    </div>
 </body>
 </html>
