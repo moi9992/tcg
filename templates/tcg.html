@@ -7,8 +7,12 @@
 </head>
 <body>
     <h1>Mon TCG</h1>
-    {% for carte in paquet %}
-    <img src="{{carte['image']}}/high.webp" alt="{{carte['name']}}">
+    {% for carte in toutes_les_cartes %}
+        {% if carte['id'] in collection %}
+        <img src="{{carte['image']}}/high.webp" alt="{{carte['name']}}">
+        {% else %}
+        <h1>????</h1>
+        {% endif %}
     {% endfor %}
 </body>
 </html>
