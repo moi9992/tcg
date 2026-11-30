@@ -13,7 +13,9 @@
         {% if carte['id'] in collection %}
         <img src="{{carte['image']}}/high.webp" alt="{{carte['name']}}" class="carte">
         {% else %}
-        <div class="carte-manquante"></div>
+        <div class="carte-manquante">
+            {{carte["id"].split("-")[1]}} {{carte["name"]}}
+        </div>
         {% endif %}
     {% endfor %}
     </div>
